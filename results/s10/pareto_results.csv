@@ -1,0 +1,7 @@
+task,model,pareto_nondominated,dominated_by
+binary,LR,True,
+binary,L-SVM,True,
+binary,RF20-D15,True,
+three_class,LR,True,
+three_class,L-SVM,True,
+three_class,RF20-D15,True,

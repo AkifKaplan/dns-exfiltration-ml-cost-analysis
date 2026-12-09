@@ -1,0 +1,4 @@
+source_file,rows,raw_columns,memory_MiB
+minimalistic-clean-BenignExtra.parquet,221022,44,58.521833419799805
+minimalistic-clean-Heavy.parquet,433045,44,104.62199306488037
+minimalistic-clean-Light.parquet,102762,44,25.858545303344727

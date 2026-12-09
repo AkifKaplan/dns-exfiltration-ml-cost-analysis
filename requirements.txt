@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn==1.6.1
+pyarrow
+joblib
+threadpoolctl
+psutil
+ipython
+jupyterlab
+ipykernel

@@ -1,0 +1,26 @@
+task,class,count,percentage
+GlobalClass,Heavy Attack,251417,33.21978941081803
+GlobalClass,Benign,221022,29.203690661959307
+GlobalClass,Heavy Benign,181628,23.998551852532078
+GlobalClass,Light Benign,60088,7.93944206683412
+GlobalClass,Light Attack,42674,5.6385260078564645
+SubClass,-,221022,29.203690661959307
+SubClass,Heavy Benign 3,181628,23.998551852532078
+SubClass,Heavy Attack text,71024,9.384418408914035
+SubClass,Light Benign -,60088,7.93944206683412
+SubClass,Heavy Attack video,37960,5.015664040357861
+SubClass,Heavy Attack image,36360,4.804255650880186
+SubClass,Heavy Attack audio,35767,4.725902416530022
+SubClass,Heavy Attack compressed,35716,4.719163774115421
+SubClass,Heavy Attack exe,34590,4.570385120020506
+SubClass,Light Attack audio,17617,2.3277384983926357
+SubClass,Light Attack compressed,10237,1.3526173019268553
+SubClass,Light Attack exe,6450,0.8522400700818811
+SubClass,Light Attack video,4368,0.5771449032740553
+SubClass,Light Attack text,3478,0.4595489866270981
+SubClass,Light Attack image,524,0.06923624755393887
+Binary,Normal,462738,61.14168458132551
+Binary,Attack,294091,38.85831541867449
+Three-Class,Normal,462738,61.14168458132551
+Three-Class,Light Attack,42674,5.6385260078564645
+Three-Class,Heavy Attack,251417,33.21978941081803

@@ -1,0 +1,153 @@
+{
+  "configs": {
+    "L-SVM": {
+      "C": 1.0,
+      "class_weight": null,
+      "family": "L-SVM"
+    },
+    "L-SVM_Balanced": {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "family": "L-SVM"
+    },
+    "L-SVM_C01": {
+      "C": 0.1,
+      "class_weight": null,
+      "family": "L-SVM"
+    },
+    "LR": {
+      "C": 1.0,
+      "class_weight": null,
+      "family": "LR"
+    },
+    "LR_Balanced": {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "family": "LR"
+    },
+    "LR_C01": {
+      "C": 0.1,
+      "class_weight": null,
+      "family": "LR"
+    },
+    "RF100": {
+      "family": "RF",
+      "max_depth": null,
+      "n_estimators": 100
+    },
+    "RF20": {
+      "family": "RF",
+      "max_depth": null,
+      "n_estimators": 20
+    },
+    "RF20-D15": {
+      "family": "RF",
+      "max_depth": 15,
+      "n_estimators": 20
+    },
+    "RF50": {
+      "family": "RF",
+      "max_depth": null,
+      "n_estimators": 50
+    }
+  },
+  "enhanced_matrix_sha256": "0802a19b160656ae7e2ac1dcaf8ddef868c1faace909e97f5d59f24d501da98f",
+  "final_features": [
+    "past_queries_5s",
+    "past_queries_10s",
+    "past_queries_60s",
+    "beh_past50_length_std",
+    "beh_past50_same_sld_count",
+    "beh_past50_same_sld_ratio",
+    "beh_past100_length_mean",
+    "beh_past100_length_std",
+    "beh_past100_same_sld_count",
+    "beh_past100_same_sld_ratio"
+  ],
+  "fold_features": {
+    "1": [
+      "past_queries_5s",
+      "past_queries_10s",
+      "past_queries_60s",
+      "beh_past50_length_std",
+      "beh_past50_same_sld_count",
+      "beh_past50_same_sld_ratio",
+      "beh_past100_length_mean",
+      "beh_past100_length_std",
+      "beh_past100_same_sld_count",
+      "beh_past100_same_sld_ratio"
+    ],
+    "2": [
+      "past_queries_5s",
+      "past_queries_10s",
+      "past_queries_60s",
+      "past20_length_std",
+      "beh_past50_same_sld_count",
+      "beh_past50_same_sld_ratio",
+      "beh_past100_length_mean",
+      "beh_past100_length_std",
+      "beh_past100_same_sld_count",
+      "beh_past100_same_sld_ratio"
+    ],
+    "3": [
+      "past_queries_5s",
+      "past_queries_10s",
+      "past_queries_60s",
+      "beh_past50_length_mean",
+      "beh_past50_same_sld_count",
+      "beh_past50_same_sld_ratio",
+      "beh_past100_length_mean",
+      "beh_past100_length_std",
+      "beh_past100_same_sld_count",
+      "beh_past100_same_sld_ratio"
+    ],
+    "4": [
+      "past_queries_5s",
+      "past_queries_10s",
+      "past_queries_60s",
+      "beh_past50_length_mean",
+      "beh_past50_same_sld_count",
+      "beh_past50_same_sld_ratio",
+      "beh_past100_length_mean",
+      "beh_past100_entropy_std",
+      "beh_past100_same_sld_count",
+      "beh_past100_same_sld_ratio"
+    ],
+    "5": [
+      "past_queries_5s",
+      "past_queries_10s",
+      "past_queries_60s",
+      "beh_past50_length_std",
+      "beh_past50_same_sld_count",
+      "beh_past50_same_sld_ratio",
+      "beh_past100_length_mean",
+      "beh_past100_length_std",
+      "beh_past100_same_sld_count",
+      "beh_past100_same_sld_ratio"
+    ]
+  },
+  "implementation": "stage8-v1",
+  "numpy_version": "2.1.3",
+  "pandas_version": "2.3.3",
+  "planned_new_fits": 90,
+  "rules": {
+    "binary": {
+      "accuracy": 0.005,
+      "fpr": 0.005,
+      "macro_f1": 0.01
+    },
+    "three_class": {
+      "accuracy": 0.005,
+      "light_recall": 0.02,
+      "macro_f1": 0.01
+    }
+  },
+  "seed": 42,
+  "sklearn_version": "1.6.1",
+  "split_manifest_sha256": "9fc3b2e4066a67df70d09a626793ae294e8ea5d1c0a6202638664158e80ca6ad",
+  "stage": 8,
+  "stage5_archive_sha256": "5c829fb9c7398f83cb1c262467bd29699827f58ec99d74d3746b54000a7e3720",
+  "stage7_archive_sha256": "05bb4199e3c02c30dd72207d152493862470176d681d1ad860a46c1c2c6fee41",
+  "test_scores_computed": false,
+  "thread_limit": 2
+}

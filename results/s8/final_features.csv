@@ -1,0 +1,11 @@
+position,feature
+0,past_queries_5s
+1,past_queries_10s
+2,past_queries_60s
+3,beh_past50_length_std
+4,beh_past50_same_sld_count
+5,beh_past50_same_sld_ratio
+6,beh_past100_length_mean
+7,beh_past100_length_std
+8,beh_past100_same_sld_count
+9,beh_past100_same_sld_ratio

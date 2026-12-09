@@ -1,0 +1,85 @@
+{
+  "stage": 10,
+  "primary_models": {
+    "binary": "RF20-D15",
+    "three_class": "RF20-D15"
+  },
+  "secondary_comparison_models": [
+    "LR",
+    "L-SVM",
+    "RF20-D15"
+  ],
+  "features": [
+    "past_queries_5s",
+    "past_queries_10s",
+    "past_queries_60s",
+    "beh_past50_length_std",
+    "beh_past50_same_sld_count",
+    "beh_past50_same_sld_ratio",
+    "beh_past100_length_mean",
+    "beh_past100_length_std",
+    "beh_past100_same_sld_count",
+    "beh_past100_same_sld_ratio"
+  ],
+  "feature_count": 10,
+  "model_configs": {
+    "LR": {
+      "C": 1.0,
+      "class_weight": null,
+      "family": "LR"
+    },
+    "L-SVM": {
+      "C": 1.0,
+      "class_weight": null,
+      "family": "L-SVM"
+    },
+    "RF20-D15": {
+      "family": "RF",
+      "max_depth": 15,
+      "n_estimators": 20
+    }
+  },
+  "pipeline": {
+    "imputer": "median, keep_empty_features=True",
+    "scale_for": [
+      "LR",
+      "L-SVM"
+    ],
+    "LR_max_iter": 5000,
+    "LR_solver": "lbfgs",
+    "L-SVM_max_iter": 10000,
+    "L-SVM_dual": "auto",
+    "RF_n_jobs": 2,
+    "random_state": 42
+  },
+  "split_manifest_sha256": "9fc3b2e4066a67df70d09a626793ae294e8ea5d1c0a6202638664158e80ca6ad",
+  "enhanced_matrix_sha256": "0802a19b160656ae7e2ac1dcaf8ddef868c1faace909e97f5d59f24d501da98f",
+  "test_scores_computed": false,
+  "selection_rules": {
+    "binary": {
+      "accuracy": 0.005,
+      "macro_f1": 0.01,
+      "fpr": 0.005
+    },
+    "three_class": {
+      "accuracy": 0.005,
+      "macro_f1": 0.01,
+      "light_recall": 0.02
+    }
+  },
+  "source_archive_sha256": {
+    "7": "05bb4199e3c02c30dd72207d152493862470176d681d1ad860a46c1c2c6fee41",
+    "8": "fd5378bd1e047746d341d6177fa285690e2cb70b0496a4944fee5ad07de3bb17",
+    "9": "80a901227d3ba91aaffcba6b99241972327fce89709a49e4094e6690444fd635"
+  },
+  "scope": "development-only model selection; internal held-out test next; no post-test tuning",
+  "limitations": [
+    "RF-based feature selection may favor RF; fold-specific feature sets used in CV",
+    "Cost measures only three Top10 models on Fold 1, not controlled 71-feature or stateless/stateful cost baselines",
+    "Batch feature computation begins with prepared timestamp, len and sld, not raw DNS packet capture",
+    "No measured streaming history buffer RAM; maximum history windows unchanged",
+    "Sampled RSS may miss short spikes; CPU threadpool limit not strict CPU affinity cap",
+    "Single-query latency includes pipeline and Python/joblib overhead; batch throughput not live latency",
+    "Model performance on different environments remains unproven"
+  ]
+}

@@ -1,0 +1,5 @@
+representation,task,unique_hashes,repeated_vector_rows,conflicting_hashes,conflicting_rows,descriptive_majority_ceiling
+Original,binary,129271,492728,989,345084,0.8244909711383989
+Original,three_class,129271,492728,1103,345613,0.7707022520621272
+Enhanced,binary,611105,185,8,143,0.9999492852492058
+Enhanced,three_class,611105,185,12,153,0.999923109893957

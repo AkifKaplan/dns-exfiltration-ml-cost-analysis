@@ -1,0 +1,54 @@
+{
+  "selected_candidate": "Top10",
+  "passed_reduction": true,
+  "passing_candidates": [
+    "Cleaned",
+    "Top50",
+    "Top40",
+    "Top30",
+    "Top20",
+    "Top15",
+    "Top10"
+  ],
+  "reference": "Enhanced RF100 Stage 5",
+  "rules": {
+    "binary": {
+      "accuracy": 0.005,
+      "macro_f1": 0.01,
+      "fpr": 0.005
+    },
+    "three_class": {
+      "accuracy": 0.005,
+      "macro_f1": 0.01,
+      "light_recall": 0.02
+    }
+  },
+  "feature_count": 10,
+  "provisional_full_development_features": [
+    "past_queries_5s",
+    "past_queries_10s",
+    "past_queries_60s",
+    "beh_past50_length_std",
+    "beh_past50_same_sld_count",
+    "beh_past50_same_sld_ratio",
+    "beh_past100_length_mean",
+    "beh_past100_length_std",
+    "beh_past100_same_sld_count",
+    "beh_past100_same_sld_ratio"
+  ],
+  "history_requirements": {
+    "max_engineered_time_window_s": 60,
+    "max_engineered_row_window": 100,
+    "previous_distinct_timestamp_needed": false,
+    "sld_history_needed": true,
+    "original_stateful_count": 0,
+    "Behavioral": 7,
+    "Original Stateful": 0,
+    "Original Stateless": 0,
+    "Temporal": 3
+  },
+  "selection_scope": "development only; fold-specific subsets for CV; consensus provisional for final fit",
+  "test_scores_computed": false,
+  "split_manifest_sha256": "9fc3b2e4066a67df70d09a626793ae294e8ea5d1c0a6202638664158e80ca6ad",
+  "enhanced_matrix_sha256": "0802a19b160656ae7e2ac1dcaf8ddef868c1faace909e97f5d59f24d501da98f"
+}

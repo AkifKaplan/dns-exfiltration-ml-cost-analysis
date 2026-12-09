@@ -1,0 +1,5 @@
+source_file,rows,missing_cells,exact_duplicate_rows
+minimalistic-clean-BenignExtra.parquet,221022,0,0
+minimalistic-clean-Heavy.parquet,433045,0,0
+minimalistic-clean-Light.parquet,102762,0,0
+ALL (source excluded from duplicate check),756829,0,0

@@ -58,7 +58,7 @@ requirements.txt
 | 09 | [09_computational_cost_analysis.ipynb](notebooks/09_computational_cost_analysis.ipynb) | Controlled Computational Cost Analysis |
 | 10 | [10_accuracy_cost_tradeoff.ipynb](notebooks/10_accuracy_cost_tradeoff.ipynb) | Accuracy–Cost Trade-off Analysis |
 | 11 | [11_final_heldout_evaluation.ipynb](notebooks/11_final_heldout_evaluation.ipynb) | Final Held-out Test |
-| 13 | [12_feature_group_ablation.ipynb](notebooks/12_feature_group_ablation.ipynb) | Feature Group Ablation Study |
+| 12 | [12_feature_group_ablation.ipynb](notebooks/12_feature_group_ablation.ipynb) | Feature Group Ablation Study |
 
 The stage numbering follows the supplied original experiment notebooks; Stage 12 is not part of this 12-notebook set.
 

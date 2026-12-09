@@ -47,18 +47,18 @@ requirements.txt
 
 | Stage | Notebook | Purpose |
 |---|---|---|
-| 01 | [stage01.ipynb](notebooks/stage01.ipynb) | Exploratory Data Analysis (EDA) |
-| 02 | [stage02.ipynb](notebooks/stage02.ipynb) | Data Preprocessing |
-| 03 | [stage03.ipynb](notebooks/stage03.ipynb) | Baseline Model Training |
-| 04 | [stage04.ipynb](notebooks/stage04.ipynb) | Temporal and Behavioral Feature Engineering |
-| 05 | [stage05.ipynb](notebooks/stage05.ipynb) | Enhanced Model Training |
-| 06 | [stage06.ipynb](notebooks/stage06.ipynb) | Reliability Analysis |
-| 07 | [stage07.ipynb](notebooks/stage07.ipynb) | Feature Selection and Stateless/Stateful Comparison |
-| 08 | [stage08.ipynb](notebooks/stage08.ipynb) | Selected-feature model training and optimization |
-| 09 | [stage09.ipynb](notebooks/stage09.ipynb) | Controlled Computational Cost Analysis |
-| 10 | [stage10.ipynb](notebooks/stage10.ipynb) | Accuracy–Cost Trade-off Analysis |
-| 11 | [stage11.ipynb](notebooks/stage11.ipynb) | Final Held-out Test |
-| 13 | [stage13.ipynb](notebooks/stage13.ipynb) | Feature Group Ablation Study |
+| 01 | [01_exploratory_data_analysis.ipynb](notebooks/01_exploratory_data_analysis.ipynb) | Exploratory Data Analysis (EDA) |
+| 02 | [02_data_preprocessing.ipynb](notebooks/02_data_preprocessing.ipynb) | Data Preprocessing |
+| 03 | [03_baseline_model_training.ipynb](notebooks/03_baseline_model_training.ipynb) | Baseline Model Training |
+| 04 | [04_feature_engineering.ipynb](notebooks/04_feature_engineering.ipynb) | Temporal and Behavioral Feature Engineering |
+| 05 | [05_enhanced_model_training.ipynb](notebooks/05_enhanced_model_training.ipynb) | Enhanced Model Training |
+| 06 | [06_reliability_analysis.ipynb](notebooks/06_reliability_analysis.ipynb) | Reliability Analysis |
+| 07 | [07_feature_selection.ipynb](notebooks/07_feature_selection.ipynb) | Feature Selection and Stateless/Stateful Comparison |
+| 08 | [08_model_optimization.ipynb](notebooks/08_model_optimization.ipynb) | Selected-feature model training and optimization |
+| 09 | [09_computational_cost_analysis.ipynb](notebooks/09_computational_cost_analysis.ipynb) | Controlled Computational Cost Analysis |
+| 10 | [10_accuracy_cost_tradeoff.ipynb](notebooks/10_accuracy_cost_tradeoff.ipynb) | Accuracy–Cost Trade-off Analysis |
+| 11 | [11_final_heldout_evaluation.ipynb](notebooks/11_final_heldout_evaluation.ipynb) | Final Held-out Test |
+| 13 | [12_feature_group_ablation.ipynb](notebooks/12_feature_group_ablation.ipynb) | Feature Group Ablation Study |
 
 The stage numbering follows the supplied original experiment notebooks; Stage 12 is not part of this 12-notebook set.
 
